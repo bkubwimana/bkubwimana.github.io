@@ -1,3 +1,7 @@
+html {
+    scroll-padding-top: 76px;
+}
+
 body {
     margin: 100px auto; 
     padding: 0;
@@ -30,46 +34,6 @@ img.profile-picture {
 @media (max-width: 1200px) {
     body {
         width: 95%; 
-    }
-}
-
-@media (max-width: 768px) {
-    body {
-        width: 100%; 
-        padding: 0 10px; 
-        box-sizing: border-box;
-    }
-
-    header {
-        box-sizing: border-box;
-    }
-
-    nav > ul {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    nav > ul > li > a {
-        padding: 7px;
-        font-size: .9rem;
-    }
-}
-
-
-@media (max-width: 768px) {
-    .profile-container {
-        flex-direction: column; 
-        align-items: center; 
-    }
-
-    .profile-text {
-        text-align: center; 
-        margin-right: 0; 
-    }
-
-    .profile-picture {
-        width: 120px; 
     }
 }
 
@@ -333,6 +297,90 @@ th {
 
 
 @media (max-width: 768px) {
+    body {
+        width: 100%;
+        margin: 82px auto 28px;
+        padding: 0 14px;
+        box-sizing: border-box;
+    }
+
+    header {
+        box-sizing: border-box;
+        padding: 8px 6px;
+    }
+
+    nav > ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2px;
+    }
+
+    nav > ul > li > a {
+        padding: 6px 8px;
+        font-size: 0.9rem;
+    }
+
+    .profile-container {
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 16px;
+        margin: 16px 0 24px;
+        margin-left: 0;
+    }
+
+    .profile-text {
+        text-align: center;
+        margin-right: 0;
+    }
+
+    img.profile-picture {
+        width: 150px;
+        max-width: 60%;
+    }
+
+    section {
+        margin: 20px 0 0 0;
+        padding: 16px;
+    }
+
+    #What > ul {
+        padding-left: 0;
+        margin: 0;
+    }
+
+    .education-list,
+    .experience-list {
+        margin-left: 0;
+        padding-left: 0;
+    }
+
+    .education-item > strong,
+    .company-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+    }
+
+    .dates {
+        margin-left: 0;
+        text-align: left;
+        font-size: 0.9rem;
+        color: #555;
+    }
+
+    .search-inputs input {
+        width: 100%;
+        box-sizing: border-box;
+        margin-right: 0;
+    }
+
+    footer {
+        position: static;
+        margin-top: 28px;
+        padding: 12px 10px;
+    }
+
     table, th, td {
         display: block;
         width: 100%;
